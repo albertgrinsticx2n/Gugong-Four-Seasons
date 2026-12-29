@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.cjs text eol=lf
+*.png binary
+*.jpg binary
+*.npy binary
+*.csv -text
+*.sha256 -text
+*.blend binary
+*.mp4 binary
+*.wav binary
+*.hdr binary
+*.zip binary
