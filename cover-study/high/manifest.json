@@ -1,0 +1,46 @@
+{
+  "status": "completed",
+  "source": "cover-study/reference-hill.blend",
+  "source_sha256": "dcb37074e6c1aa37dd565ff1f0558ca8b49c9b72604a2cd6a1eaf149867db249",
+  "blender_version": "5.2.0 LTS",
+  "frames": [
+    {
+      "frame": 1,
+      "seconds_from_start": 0.0,
+      "image": "cover-study/high/frame_000001.png",
+      "camera": "中轴参考 · 庭院分布",
+      "camera_location": [
+        0.0,
+        -1690.0,
+        1120.0
+      ],
+      "camera_lens_mm": 60.0
+    }
+  ],
+  "limitations": [
+    "Sparse frames do not establish timing or smoothness.",
+    "Physics caches are not baked; simulations may require sequential evaluation.",
+    "Rendering does not establish aesthetic quality or user preference."
+  ],
+  "scene": "宫阙四时 · 封面建筑构图参考",
+  "engine": "CYCLES",
+  "original_resolution": [
+    1920,
+    1440,
+    100
+  ],
+  "preview_resolution": [
+    1680,
+    1260
+  ],
+  "fps": 60.0,
+  "frame_range": [
+    1,
+    1
+  ],
+  "view_transform": "AgX",
+  "exposure": 0.0,
+  "render_border": false,
+  "source_will_be_saved": false,
+  "source_unchanged": true
+}

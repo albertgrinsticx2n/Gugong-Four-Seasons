@@ -1,0 +1,107 @@
+{
+  "春·海棠与红墙.png": {
+    "frame": 93,
+    "seconds": 1.53333,
+    "sha256": "cab9a08fc4cae64887569f2e0c2b79e8f10d0ba00310339b5627fdf1f0eebaac"
+  },
+  "午门·五凤楼.png": {
+    "frame": 552,
+    "seconds": 9.18333,
+    "sha256": "f0f0ef24f723b980597569b8a6002577443de07ec6a78a001b799db361a124d3"
+  },
+  "夏·内金水桥.png": {
+    "frame": 996,
+    "seconds": 16.58333,
+    "sha256": "43c654a775fb857b96cac002ef075b483c847f49d7d15db986c05d0a853f1a1b"
+  },
+  "太和殿·三台.png": {
+    "frame": 1540,
+    "seconds": 25.65,
+    "sha256": "aa07270fbcd2d604e75465d31baef6eff09613e3a725373ac056ab29f54730d8"
+  },
+  "太和殿·金台御座.png": {
+    "frame": 2220,
+    "seconds": 36.98333,
+    "sha256": "7bf317fb6ed2af1424d1715e4b5f345aa49cf0edccc5d5c6733c4286f34607f8"
+  },
+  "太和殿·龙屏近景.png": {
+    "frame": 2536,
+    "seconds": 42.25,
+    "sha256": "1a2142f77bcd86d5ddba8470a818d51f97533b1906c91b06e96dba1621bb3453"
+  },
+  "秋·中和殿.png": {
+    "frame": 3162,
+    "seconds": 52.68333,
+    "sha256": "c139490e1ed8ceadda495d52543c5e505150d8261f82271862472366827ed9c9"
+  },
+  "秋·保和殿.png": {
+    "frame": 3521,
+    "seconds": 58.66667,
+    "sha256": "ca356bc51331626d6cc6e35abd8f46647a2610181074c5324a73abf44ad68e7c"
+  },
+  "秋·银杏拂檐.png": {
+    "frame": 4540,
+    "seconds": 75.65,
+    "sha256": "2c9650b40ee0312d6fdf9cf9b001ca575f0f51c7039527cc5291537283c66201"
+  },
+  "暮色·金瓦映日.png": {
+    "frame": 4862,
+    "seconds": 81.01667,
+    "sha256": "497f55e939f93790c0c74f2a83a8b1e060933e1b2f39f3f699e99ace1558be67"
+  },
+  "暮色·宫墙晚霞.png": {
+    "frame": 4970,
+    "seconds": 82.81667,
+    "sha256": "bf49fd132a271af892930e6833e576c392d26ab44d4f2d74ffffc2b847dba1a6"
+  },
+  "秋·飞越内廷.png": {
+    "frame": 3840,
+    "seconds": 63.98333,
+    "sha256": "cb214058f6d327babc92cd1492c5e9d7b84748701dd4ee94ec18a2844f78e637"
+  },
+  "秋·长街落叶.png": {
+    "frame": 4326,
+    "seconds": 72.08333,
+    "sha256": "caee9671d5fed4fe54d08e6feb4425ae395a5ccc0b2dccdc2d6c7b2420bb2f06"
+  },
+  "初雪·西六宫.png": {
+    "frame": 5314,
+    "seconds": 88.55,
+    "sha256": "17b3a505e62eae4f6a0ecda243473828063a4ce68f8c0e52c1367d2b598d91a0"
+  },
+  "体和殿·隔门望雪.png": {
+    "frame": 5549,
+    "seconds": 92.46667,
+    "sha256": "cd149c19e8c83d7dceabe95e80d70d979014cb323839dd9347bf192b626f9a47"
+  },
+  "雪·储秀宫.png": {
+    "frame": 5639,
+    "seconds": 93.96667,
+    "sha256": "3043fa342e5cfe7b7dc3928993086351cd130cf0c0a1124017d6dc51a15c84e4"
+  },
+  "雪·铜龙与宫灯.png": {
+    "frame": 5753,
+    "seconds": 95.86667,
+    "sha256": "602e6f7384d60616748bbb253d6ec8919cd1fa8c4d95caf36b0041c1204cb19a"
+  },
+  "储秀宫·灯下宝座.png": {
+    "frame": 6024,
+    "seconds": 100.38333,
+    "sha256": "93047c4e38c1eae920f324ee3183e52c74fee4ae454b4342b8905570157d178c"
+  },
+  "夜·宫墙月色.png": {
+    "frame": 6243,
+    "seconds": 104.03333,
+    "sha256": "ad4a8ea7b86e1b178d470733edfab5dea02c1254948afc49e55cee483efdd9e9"
+  },
+  "夜·内廷灯火.png": {
+    "frame": 6455,
+    "seconds": 107.56667,
+    "sha256": "1e58189e00f2b3e710d6e95c98a25f5a9f9b50ed3c4f67dc6804210bd6920e44"
+  },
+  "夜·中轴.png": {
+    "frame": 6960,
+    "seconds": 115.98333,
+    "sha256": "e0d4012fcca8f8e1154f8f8754fcfc9566dad399c5e51f2b6fd9258ae304e726"
+  }
+}

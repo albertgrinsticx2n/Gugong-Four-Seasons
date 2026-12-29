@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宫阙四时　·　飞行导览</title>
+<style>
+:root{color-scheme:dark;--chalk:#efe4ca;--brass:#d3ae74;--rubric:#c65139;--raised:#242925;--ground:#151816;--fine:#414338;--muted:#aba893;--ink:#0b0e0c;--serif:"Songti SC","Noto Serif CJK SC","STSong","SimSun",serif;--ui:"Microsoft YaHei UI","PingFang SC",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--ground);color:var(--chalk);font:15px var(--ui);font-variant-numeric:tabular-nums}
+body{margin:0 auto;padding:clamp(15px,2.8vw,52px) clamp(16px,4vw,74px);max-width:1980px}
+h1,h2,h3,p,figure{margin:0}
+a{color:inherit;text-decoration-color:#887756;text-underline-offset:5px}
+a:hover{color:#ffdc96}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid #e9be79;outline-offset:4px}
+button{font:inherit;cursor:pointer;background:transparent;border:none;color:inherit}
+header,.logo,.actions,.under,.now,.mline,.transport,.stripe,footer{display:flex;align-items:center;justify-content:space-between}
+header{padding-bottom:clamp(16px,1.5vw,28px);border-bottom:1px solid var(--fine);gap:20px}
+.logo{gap:19px;justify-content:flex-start}
+.seal{font:600 17px/1.12 var(--serif);background:#a13c29;padding:5px 7px 6px;color:#f6debc;border-radius:1px;outline:1px solid #d28964;outline-offset:-4px;text-align:center;transform:rotate(-2deg)}
+h1{letter-spacing:.19em;font:500 clamp(29px,2.52vw,50px)/1.2 var(--serif);white-space:nowrap}
+.sub{color:var(--muted);font-size:12px;letter-spacing:.225em;padding-left:20px;border-left:1px solid var(--fine);line-height:1.9}
+.actions{gap:24px;color:var(--muted);font-size:13px}
+.actions .action{color:var(--chalk);background:#333126;padding:11px 18px;border:1px solid #6c5b40;text-decoration:none;transition:background .15s}
+.actions .action:hover{background:#514630}
+main{display:grid;grid-template-columns:minmax(0,2.68fr) minmax(280px,1fr);gap:clamp(22px,2.4vw,46px);padding:clamp(20px,2vw,38px) 0 16px}
+.screen{position:relative;background:#090a09;aspect-ratio:16/9;box-shadow:0 14px 34px #0002}
+video{display:block;width:100%;height:100%;aspect-ratio:16/9;object-fit:contain}
+#cover{position:absolute;inset:0;display:grid;place-content:center;align-content:center;justify-items:center;background:linear-gradient(0deg,#160d0661,transparent 59%,#12140b09);width:100%;padding:0}
+#cover span{display:grid;place-content:center;width:clamp(54px,5vw,93px);aspect-ratio:1;border-radius:100%;background:#1719146b;border:1px solid #fff5ddba;backdrop-filter:blur(8px);transition:transform .2s}
+#cover:hover span{transform:scale(1.07)}
+#cover svg{width:25px;height:25px;margin-left:3px;fill:var(--chalk)}
+[hidden]{display:none!important}
+.under{padding:21px 0 12px;gap:17px}
+.now{justify-content:flex-start;gap:15px;min-width:0}
+#season{line-height:1;color:#e0c192;border:1px solid #796447;display:inline-block;padding:6px 8px;font:17px/1.3 var(--serif)}
+h2{font:500 clamp(20px,1.8vw,34px)/1.3 var(--serif);letter-spacing:.07em;text-wrap:balance}
+#clock{font:14px/1.4 Consolas,monospace;letter-spacing:.05em;white-space:nowrap;color:var(--muted)}#clock b{color:var(--chalk);font-weight:normal}
+#desc{color:#c0b8a6;font-size:14px;line-height:1.94;min-height:2em;margin:0 0 18px}
+.transport{justify-content:flex-start;gap:22px;color:var(--muted);font-size:13px}
+.transport button{padding:5px 0;border-bottom:1px solid transparent;white-space:nowrap}
+.transport button:hover,.transport button[aria-pressed=true]{color:var(--chalk);border-color:var(--brass)}
+.transport .more{margin-left:auto;display:flex;align-items:center;gap:19px}
+.chart{border-left:1px solid var(--fine);padding-left:clamp(18px,2vw,38px);display:flex;flex-flow:column nowrap;min-width:0}
+.mline{font:500 19px/1.4 var(--serif);letter-spacing:.13em;color:#deca9e}
+.mline small{font:12px/1.2 var(--ui);color:#a7a995;letter-spacing:.03em}
+.plate{width:100%;height:0;min-height:280px;flex:auto;margin:13px 0 17px}
+.plate svg{height:100%;width:100%;display:block;overflow:visible}
+.r0{fill:#71654c;stroke:#423d30;stroke-width:1.55}
+.r1{fill:#927a50;stroke:#584831;stroke-width:1.5}
+.r2{fill:#c5a066;stroke:#776042;stroke-width:2}
+#atlas text{font:500 33px var(--serif);letter-spacing:1px;fill:#eee1c5;paint-order:stroke;stroke:#1c201c;stroke-width:9;stroke-linejoin:round}
+#atlas .location{cursor:pointer}
+#atlas .location:hover text,#atlas .location:focus text{fill:#ffd599}
+#atlas .location path{fill:none;stroke:#c7b692;stroke-width:1.45;opacity:.8}
+#atlas .location circle{fill:#d5bf94}
+#atlas .location:hover circle,#atlas .location:focus circle{fill:#ff9267;stroke:#72392e;stroke-width:8}
+#atlas .minor{font-size:23px}
+.readout{border-top:1px solid var(--fine);border-bottom:1px solid var(--fine);padding:15px 0 17px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.readout small{color:var(--muted);font-size:11px;white-space:nowrap}
+.readout strong{font:19px/1.55 Consolas,monospace;font-weight:400;color:var(--chalk);white-space:nowrap}
+.readout i{font:11px var(--ui);font-style:normal;color:var(--muted);margin-left:3px}
+.chapters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:14px 0 18px;border:1px solid var(--fine)}
+.chapters button{padding:20px 22px 18px;display:flex;flex-direction:column;align-items:stretch;gap:12px;text-align:left;border-left:1px solid var(--fine);border-top:3px solid transparent;color:#d5cab3;text-decoration:none}
+.chapters button:first-child{border-left:none}
+.chapters button:hover{background:#252821}
+.chapters button.active{border-top:3px solid var(--leaf);background:#262923}
+.chapters button strong{font:500 clamp(18px,1.38vw,25px)/1.4 var(--serif);letter-spacing:.06em}
+.chapters button small{font:13px/1.4 Consolas,monospace;color:#b7b099;letter-spacing:.04em}
+.chapters button em{font-size:12px;letter-spacing:.04em;font-style:normal;color:var(--muted)}
+.chapters .stripe{gap:6px}
+footer{border-top:1px solid var(--fine);font-size:12px;color:#9a9b88;padding-top:20px;line-height:1.8;align-items:flex-start;gap:8px 28px;flex-wrap:wrap}
+footer nav{display:flex;gap:26px}
+#notice{padding:20px;color:#f6cb89;line-height:1.8}
+@media(max-width:1100px){.sub{display:none}main{grid-template-columns:minmax(0,2.3fr) minmax(254px,1fr)}.chapters button{padding:14px}.readout strong{font-size:17px}.readout i{margin-left:0}.plate{min-height:294px}}
+@media(max-width:850px){.actions .action{display:none}main{grid-template-columns:1fr;padding-bottom:10px;gap:25px}.chart{border-top:1px solid var(--fine);border-left:none;padding:20px 0 0}.plate{height:min(78vh,560px)}.readout{text-align:center}.chapters{grid-template-columns:1fr 1fr}.chapters button:nth-child(odd){border-left:none}.chapters button:nth-child(n+3){border-bottom:1px solid var(--fine)}.transport{gap:12px}.transport .more{gap:12px}.logo{gap:10px}header{gap:10px}.actions{gap:12px}.now{gap:9px}h1{letter-spacing:.11em}.under{gap:10px}.sub{display:none}#clock{font-size:12px}#season{font-size:14px;padding:4px 6px}}
+@media(max-width:480px){.chapters button em,.actions a:first-child{display:none}#clock{font-size:11px}h2{font-size:18px}#desc{font-size:13px}.transport{font-size:12px}.mline{font-size:17px}.transport .more{gap:9px}.chapters button{gap:7px}.chapters button strong{font-size:17px}}
+</style></head>
+<body>
+<header>
+<div class="logo"><span class="seal" aria-hidden="true">飛<br>行</span><h1>宫阙四时</h1><div class="sub">紫禁城飞行导览<br>一镜穿行　四季昼夜</div></div>
+<div class="actions"><a href="@@CLEAN@@">无声版</a><a href="@@MOVIE@@">播放原片</a><a class="action" href="殿内细览/细览.html">殿内细览　↗</a></div>
+</header>
+<main>
+<section>
+<figure class="screen">
+<video preload="metadata" playsinline poster="@@POSTER@@" src="@@MOVIE@@" id="film" aria-label="宫阙四时影片"></video>
+<button aria-label="开始播放" id="cover"><span><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M5 2 25 14 5 26Z"/></svg></span></button>
+</figure>
+<div id="notice" hidden>请将导览页与两条 MP4 放在同一目录，用支持 H.264 的浏览器打开。</div>
+<div class="under">
+<div class="now"><span id="season">春</span><h2 id="shot">海棠初绽</h2></div><span id="clock"><b id="time">00:00</b>　/　01:56</span>
+</div>
+<p id="desc">镜头从花枝间升起，沿红墙掠向午门。</p>
+<div class="transport">
+<button id="prev" title="上一个镜位">‹　上一处</button><button id="next" title="下一个镜位">下一处　›</button>
+<div class="more"><button id="rate" aria-pressed="false">半速赏细节</button><button id="full">全屏　⤢</button></div>
+</div>
+</section>
+<aside class="chart">
+<div class="mline">飞行位置<small>点选地名可跳转</small></div>
+<div class="plate">
+<svg id="atlas" viewBox="-445 -546 890 1160" role="group" aria-label="模型平面与飞行轨迹">
+<rect x="-406" y="-511" width="812" height="1022" stroke="#263a3b" fill="none" stroke-width="47"/>
+<rect x="-376.5" y="-480.5" width="753" height="961" stroke="#845142" fill="#242723" stroke-width="8"/>
+<path d="@@WATER_LINE@@" fill="#475f5f" fill-rule="evenodd"/>
+<g stroke="#504638" stroke-width="3" fill="none">
+<path d="M-110 465V-134H110V465M-59 -128V-337H59V-128M-183 -201V-372H183V-201M0 585V-466" stroke-dasharray="8 4"/>
+<path d="M-77 475V564H-54V488H54V564H77V475" stroke="#87564b" stroke-width="6"/>
+</g>
+<g stroke="#9a9379" stroke-width="4"><path d="M-25.9 379V397M-11.4 379V398M0 379V399M11.4 379V398M25.9 379V397"/></g>
+<path d="M-46 157H46V61H25V0H45V-62H-45V0H-25V61H-46Z" fill="#978f7c" opacity=".56"/>
+<g>@@ROOF_PLAN@@</g>
+<path id="path" d="@@TRACK_LINE@@" stroke="#d4c193" opacity=".71" stroke-linecap="round" stroke-width="4.7" stroke-dasharray="6 8" fill="none"/>
+<path id="visited" d="@@TRACK_LINE@@" stroke="#f5875e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6.4" fill="none" style="stroke-dasharray:0 9999"/>
+<g aria-hidden="true" transform="translate(325,-426)">
+<path d="M0 -31 11 10 0 3 -11 10Z" fill="#e5dac2"/><text y="40" x="0" text-anchor="middle" class="minor">北</text></g>
+<g aria-hidden="true" transform="translate(-350,558)"><path d="M0 -9V0H100V-9" stroke="#c4b896" stroke-width="3" fill="none"/><text y="31" x="50" text-anchor="middle" class="minor">100 m</text></g>
+<g id="pins"></g>
+<g id="point" pointer-events="none" transform="translate(98.5,577)">
+<path d="M0 -76 -34 -16 34 -16Z" fill="#e8bf74" opacity=".36"/><circle r="20" fill="#271e14" stroke="#efcf94" stroke-width="3"/><path d="M0 -14 10 11 0 6 -10 11Z" fill="#ffb273"/>
+</g>
+</svg></div>
+<div class="readout">
+<div><small>累计航程</small><div><strong id="meters">0</strong><i>m</i></div></div>
+<div><small>相机 Z 坐标</small><div><strong id="alt">4.3</strong><i>m</i></div></div>
+<div><small>镜头焦距</small><div><strong id="lens">40.4</strong><i>mm</i></div></div>
+</div></aside>
+</main>
+<nav class="chapters" aria-label="按季节浏览">
+<button data-time="0" class="active" style="--leaf:#d69d98"><div class="stripe"><strong>春　午门花朝</strong><small>00:00</small></div><em>海棠　·　五凤楼</em></button>
+<button data-time="12.5" style="--leaf:#80a49d"><div class="stripe"><strong>夏　金水晴虹</strong><small>00:12</small></div><em>金水桥　·　太和殿</em></button>
+<button data-time="48.3" style="--leaf:#deaa59"><div class="stripe"><strong>秋　三殿流霞</strong><small>00:48</small></div><em>中和殿　·　保和殿　·　东六宫</em></button>
+<button data-time="87.9" style="--leaf:#8baecb"><div class="stripe"><strong>冬　雪夜宫灯</strong><small>01:27</small></div><em>体和殿　·　储秀宫　·　中轴夜景</em></button>
+</nav>
+<footer>
+<div>影片时长 116 秒　·　1920 × 1080　·　60 fps<br>平面示意按模型基址绘制。Z 坐标以工程地坪为基准，不代表离地净高。</div>
+<nav><a href="殿内细览/细览.html">殿内细览</a><a href="制作说明.md">制作说明</a><a href="资料/相机轨迹.csv" download>相机轨迹</a></nav></footer>
+
+<script>
+'use strict';
+const route=@@PATH_DATA@@;
+const byId=id=>document.getElementById(id);
+const film=byId('film'),cover=byId('cover'), marker=byId('point'),track=byId('visited');
+const chapters=Array.from(document.querySelectorAll('.chapters button'));
+const lengths=track.getTotalLength(), seasons=Array.from('春夏秋冬');
+const moments=[
+ [0,'海棠初绽','从花枝间升起，沿着红墙向西北转弯。抬头看，午门两翼正在视野中展开。'],
+ [3.7,'午门 · 五凤楼','南面城楼渐次显露。沿中轴线俯冲，朝正中的券洞收拢。'],
+ [10.65,'券洞过春','飞过厚重的城台，借券洞内外的一暗一明，让春色转入盛夏。'],
+ [12.5,'夏日金水河','离开城门后向右上方拉起，迎面看五座白石桥沿着河道排开。'],
+ [16.25,'内金水桥','压低视线，从桥心掠过。远处的太和门逐渐盖住天空。'],
+ [19.36,'太和门','从门前的铜狮与石制陈设之间上升，进入中间一跨。穿门时留意柱头和彩枋。'],
+ [23.36,'太和殿前广场','越过太和门，向右侧抬升。三层白石台基和大殿在同一画面里展开。'],
+ [29.65,'御路与丹陛','低空折回中轴，顺着御路爬升。石栏向身后退去，镜头从檐下进入明间。'],
+ [35.45,'金殿 · 明间','放慢速度，从开启的槅扇间穿过。两侧的朱柱和金龙柱将视线引向宝座。'],
+ [39.3,'宝座与地屏','靠近殿内陈设，顺着宝座的中线慢慢抬头。可切到半速细看雕饰。'],
+ [43.25,'蟠龙藻井','仰望层层收进的藻井。转向东侧，随着视线回落，殿外的日色开始转暖。'],
+ [48.3,'金殿回望','从屏风一侧绕出，穿过后檐的柱列。屋檐下的暗部衬出秋日天光。'],
+ [51.9,'中和殿','贴着中和殿东侧转弯，近看方形攒尖顶的翼角与檐下彩画。'],
+ [56.7,'保和殿','贴近正立面，接着从琉璃瓦上掠过。越过正脊，内廷的院落在眼前铺开。'],
+ [61.2,'内廷俯瞰','从外朝向东北飞行，越过重重院墙，在一条狭长的红墙夹道前俯冲。'],
+ [68.4,'东二长街','对准门洞，沿长街贴地向北飞。看两侧檐影的变化，再跟随落叶转向西侧。'],
+ [74.6,'承乾宫 · 银杏','飞出长街，绕过金黄的树冠。斜阳穿过枝叶，映亮屋脊。'],
+ [79.34,'霞映金瓦','从东六宫向西升起。此时可以沿着屋脊望向落日，看霞光掠过中轴线。'],
+ [87.9,'西六宫 · 初雪','转弯下降，穿过飘雪。从体和殿正中的通道飞向储秀宫。'],
+ [93.1,'体和殿与储秀宫','从过殿中穿出，降低视线，沿院中的石路缓缓靠近储秀宫。'],
+ [98.72,'窗前灯火','飞至木槅扇前减速，稍作停留，再沿着来路倒飞出院。'],
+ [102.24,'雪夜回升','从西六宫向后升高，屋宇间的暖光渐渐连成一片。'],
+ [108.3,'夜归中轴','镜头退至中轴上空。三大殿重回画面中央，宫灯从近处延伸到远山脚下。']
+];
+const pins=[
+ ['储秀宫',-96.5,-337,-205,-393,96.28],
+ ['体和殿',-96.5,-307,-213,-304,91.46],
+ ['东六宫',120.75,-289,201,-292,74.5],
+ ['内廷',0,-208,197,-193,63.7],
+ ['保和殿',0,-33,192,-64,57.55],
+ ['中和殿',0,28,-190,10,52.33],
+ ['太和殿',0,91,203,104,31.18],
+ ['太和门',0,296,-184,281,19.45],
+ ['内金水桥',0,389,176,389,15.1],
+ ['午门',0,475,-190,469,4.3]
+];
+const fmt=sec=>Math.floor(sec/60).toString().padStart(2,'0')+':'+(Math.floor(sec)%60).toString().padStart(2,'0');
+const at=(t)=>moments.reduce((i,row,k)=>Math.round(row[0]*60)<=Math.round(t*60)?k:i,0);
+let cur=-1,chapter=-1,last=-1;
+function show(t){
+ if(!Number.isFinite(t))return;
+ const i=Math.min(route.length-1,Math.max(0,Math.round(t*60)));
+ if(i===last && t<116)return;
+ last=i;
+ const [x,y,z,az,lens,meters,progress]=route[i];
+ marker.setAttribute('transform','translate('+x+' '+y+') rotate('+az+')');
+ track.style.strokeDasharray=(lengths*progress/route[route.length-1][6]).toFixed(3)+' '+(lengths+5);
+ byId('time').textContent=fmt(t);
+ byId('alt').textContent=z.toFixed(1);
+ byId('meters').textContent=Math.round(meters).toLocaleString('zh-CN');
+ byId('lens').textContent=lens.toFixed(1);
+ let now=at(i/60);
+ if(cur!==now){
+  cur=now;
+  byId('shot').textContent=moments[cur][1];
+  byId('desc').textContent=moments[cur][2];
+ }
+ let index=chapters.reduce((k,b,n)=>Math.round(Number(b.dataset.time)*60)<=i?n:k,0);
+ if(index!==chapter){
+  chapter=index;
+  byId('season').textContent=seasons[chapter];
+  chapters.forEach((el,j)=>{
+   el.classList.toggle('active',j===chapter);
+   if(j===chapter)el.setAttribute('aria-current','step');else el.removeAttribute('aria-current');
+  });
+ }
+}
+function play(){
+ const res=film.play();
+ if(res)res.catch(e=>{if(e.name!=='AbortError')cover.hidden=false});
+}
+function jump(sec){
+ const t=Math.round(sec*60)/60;
+ film.currentTime=t;
+ show(t);play();
+}
+cover.onclick=()=>{if(film.ended)film.currentTime=0;play()};
+film.addEventListener('play',()=>{cover.hidden=true;film.controls=true});
+film.addEventListener('ended',()=>{cover.hidden=false;film.controls=false;show(116)});
+film.addEventListener('error',()=>{byId('notice').hidden=false;cover.hidden=true});
+if(film.error)byId('notice').hidden=false;
+film.addEventListener('seeked',()=>show(film.currentTime));
+film.addEventListener('pause',()=>show(film.currentTime));
+if('requestVideoFrameCallback'in film){
+ function onFrame(now,metadata){if(!film.seeking)show(metadata.mediaTime);film.requestVideoFrameCallback(onFrame)}
+ film.requestVideoFrameCallback(onFrame);
+} else film.addEventListener('timeupdate',()=>show(film.currentTime));
+byId('prev').onclick=()=>{
+ let i=at(film.currentTime);
+ if(film.currentTime-moments[i][0]<1.25)i=Math.max(0,i-1);
+ jump(moments[i][0]);
+};
+byId('next').onclick=()=>jump(moments[(at(film.currentTime)+1)%moments.length][0]);
+byId('rate').onclick=()=>{
+ film.playbackRate=film.playbackRate===1 ? .5 : 1;
+ const slow=film.playbackRate<1;
+ byId('rate').setAttribute('aria-pressed',String(slow));
+ byId('rate').textContent=slow?'恢复原速':'半速赏细节';
+};
+byId('full').onclick=()=>{
+ if(film.requestFullscreen)film.requestFullscreen().catch(()=>{});
+ else if(film.webkitEnterFullscreen)film.webkitEnterFullscreen();
+};
+chapters.forEach(b=>b.onclick=()=>jump(Number(b.dataset.time)));
+function svg(tag,attrs,parent){
+ const node=document.createElementNS('http://www.w3.org/2000/svg',tag);
+ for(const key in attrs)node.setAttribute(key,attrs[key]);
+ parent.appendChild(node);return node;
+}
+for(const [name,x,y,lx,ly,t]of pins){
+ const pin=svg('g',{class:'location',role:'button',tabindex:'0','aria-label':'跳到'+name+' '+fmt(t)},byId('pins'));
+ const s=lx>0?1:-1;
+ svg('path',{d:'M'+x+','+y+' L'+(lx-s*50)+','+ly+' L'+lx+','+ly},pin);
+ svg('circle',{cx:x,cy:y,r:5.2},pin);
+ svg('text',{x:lx+11*s,y:ly+11,'text-anchor':s>0?'start':'end'},pin).textContent=name;
+ pin.onclick=()=>jump(t);
+ pin.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();jump(t)}};
+}
+show(0);
+</script>
+</body></html>

@@ -1,0 +1,17 @@
+﻿用途,工程文件,起始帧,结束帧（含）,场景对象数,链接库数,外部天光数,所需构件库（相对工程根目录）,所需天光（相对工程根目录）,含依赖合计（MB）,音轨
+总装,宫阙四时_总装.blend,1,6960,82032,10,6,构件库/A_补建宫宇.blend、构件库/B_保和殿.blend、构件库/D_远景环境.blend、构件库/E_东六宫.blend、构件库/G_午门与太和门.blend、构件库/L_灯彩与花木.blend、构件库/S_宫城基址.blend、构件库/T_太和殿.blend、构件库/W_西六宫.blend、构件库/Z_中和殿.blend,天光/grasslands_sunset_4k.hdr、天光/kloppenheim_06_puresky_4k.hdr、天光/qwantani_dusk_1_puresky_4k.hdr、天光/qwantani_dusk_2_puresky_4k.hdr、天光/sunflowers_puresky_4k.hdr、天光/the_sky_is_on_fire_4k.hdr,1035.91,已内置混音
+分镜,分镜/01_春明午门.blend,1,726,19424,7,1,构件库/A_补建宫宇.blend、构件库/B_保和殿.blend、构件库/D_远景环境.blend、构件库/G_午门与太和门.blend、构件库/L_灯彩与花木.blend、构件库/S_宫城基址.blend、构件库/T_太和殿.blend,天光/sunflowers_puresky_4k.hdr,697.99,无
+分镜,分镜/02_金水晴虹.blend,727,1358,33273,8,1,构件库/A_补建宫宇.blend、构件库/B_保和殿.blend、构件库/D_远景环境.blend、构件库/G_午门与太和门.blend、构件库/L_灯彩与花木.blend、构件库/S_宫城基址.blend、构件库/T_太和殿.blend、构件库/Z_中和殿.blend,天光/sunflowers_puresky_4k.hdr,707.4,无
+分镜,分镜/03_太和丹陛.blend,1359,2128,30483,8,1,构件库/A_补建宫宇.blend、构件库/B_保和殿.blend、构件库/D_远景环境.blend、构件库/G_午门与太和门.blend、构件库/L_灯彩与花木.blend、构件库/S_宫城基址.blend、构件库/T_太和殿.blend、构件库/Z_中和殿.blend,天光/sunflowers_puresky_4k.hdr,707.33,无
+分镜,分镜/04_金殿仰观.blend,2129,2840,16839,6,2,构件库/A_补建宫宇.blend、构件库/D_远景环境.blend、构件库/L_灯彩与花木.blend、构件库/S_宫城基址.blend、构件库/T_太和殿.blend、构件库/Z_中和殿.blend,天光/kloppenheim_06_puresky_4k.hdr、天光/sunflowers_puresky_4k.hdr,612.45,无
+分镜,分镜/05_三殿秋声.blend,2841,3601,39519,7,2,构件库/A_补建宫宇.blend、构件库/B_保和殿.blend、构件库/D_远景环境.blend、构件库/L_灯彩与花木.blend、构件库/S_宫城基址.blend、构件库/T_太和殿.blend、构件库/Z_中和殿.blend,天光/kloppenheim_06_puresky_4k.hdr、天光/sunflowers_puresky_4k.hdr,713.38,无
+分镜,分镜/06_凌空入苑.blend,3602,4199,40323,8,1,构件库/A_补建宫宇.blend、构件库/B_保和殿.blend、构件库/D_远景环境.blend、构件库/E_东六宫.blend、构件库/L_灯彩与花木.blend、构件库/S_宫城基址.blend、构件库/T_太和殿.blend、构件库/Z_中和殿.blend,天光/kloppenheim_06_puresky_4k.hdr,807.99,无
+分镜,分镜/07_长街银杏.blend,4200,4448,28396,7,3,构件库/A_补建宫宇.blend、构件库/D_远景环境.blend、构件库/E_东六宫.blend、构件库/L_灯彩与花木.blend、构件库/S_宫城基址.blend、构件库/T_太和殿.blend、构件库/Z_中和殿.blend,天光/grasslands_sunset_4k.hdr、天光/kloppenheim_06_puresky_4k.hdr、天光/the_sky_is_on_fire_4k.hdr,757.17,无
+分镜,分镜/08_霞染金阙.blend,4449,5549,30340,8,4,构件库/A_补建宫宇.blend、构件库/D_远景环境.blend、构件库/E_东六宫.blend、构件库/L_灯彩与花木.blend、构件库/S_宫城基址.blend、构件库/T_太和殿.blend、构件库/W_西六宫.blend、构件库/Z_中和殿.blend,天光/grasslands_sunset_4k.hdr、天光/kloppenheim_06_puresky_4k.hdr、天光/qwantani_dusk_2_puresky_4k.hdr、天光/the_sky_is_on_fire_4k.hdr,843.35,无
+分镜,分镜/09_庭院初雪.blend,5550,6023,10701,7,2,构件库/A_补建宫宇.blend、构件库/D_远景环境.blend、构件库/L_灯彩与花木.blend、构件库/S_宫城基址.blend、构件库/T_太和殿.blend、构件库/W_西六宫.blend、构件库/Z_中和殿.blend,天光/qwantani_dusk_1_puresky_4k.hdr、天光/qwantani_dusk_2_puresky_4k.hdr,675.45,无
+分镜,分镜/10_灯照西苑.blend,6024,6498,20615,7,2,构件库/A_补建宫宇.blend、构件库/D_远景环境.blend、构件库/L_灯彩与花木.blend、构件库/S_宫城基址.blend、构件库/T_太和殿.blend、构件库/W_西六宫.blend、构件库/Z_中和殿.blend,天光/qwantani_dusk_1_puresky_4k.hdr、天光/qwantani_dusk_2_puresky_4k.hdr,675.76,无
+分镜,分镜/11_万家灯火.blend,6499,6960,38836,8,1,构件库/A_补建宫宇.blend、构件库/B_保和殿.blend、构件库/D_远景环境.blend、构件库/L_灯彩与花木.blend、构件库/S_宫城基址.blend、构件库/T_太和殿.blend、构件库/W_西六宫.blend、构件库/Z_中和殿.blend,天光/qwantani_dusk_1_puresky_4k.hdr,758.57,无
+殿内细览,殿内细览/太和殿_内檐.blend,1,3,11689,4,1,构件库/D_远景环境.blend、构件库/S_宫城基址.blend、构件库/T_太和殿.blend、构件库/Z_中和殿.blend,天光/kloppenheim_06_puresky_4k.hdr,519.81,无
+殿内细览,殿内细览/中和殿_内檐.blend,1,3,484,2,1,构件库/S_宫城基址.blend、构件库/Z_中和殿.blend,天光/kloppenheim_06_puresky_4k.hdr,438.41,无
+殿内细览,殿内细览/保和殿_内檐.blend,1,3,7938,1,1,构件库/B_保和殿.blend,天光/kloppenheim_06_puresky_4k.hdr,117.95,无
+殿内细览,殿内细览/交泰殿_内檐.blend,1,3,580,3,1,构件库/A_补建宫宇.blend、构件库/T_太和殿.blend、构件库/Z_中和殿.blend,天光/kloppenheim_06_puresky_4k.hdr,146.11,无

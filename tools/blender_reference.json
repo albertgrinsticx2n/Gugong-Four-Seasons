@@ -1,0 +1,429 @@
+[
+  {
+    "kind": "main",
+    "file": "outputs/宫阙四时/宫阙四时_总装.blend",
+    "dependencies": [
+      "A_补建宫宇.blend",
+      "B_保和殿.blend",
+      "D_远景环境.blend",
+      "E_东六宫.blend",
+      "G_午门与太和门.blend",
+      "L_灯彩与花木.blend",
+      "S_宫城基址.blend",
+      "T_太和殿.blend",
+      "W_西六宫.blend",
+      "Z_中和殿.blend",
+      "grasslands_sunset_4k.hdr",
+      "kloppenheim_06_puresky_4k.hdr",
+      "qwantani_dusk_1_puresky_4k.hdr",
+      "qwantani_dusk_2_puresky_4k.hdr",
+      "sunflowers_puresky_4k.hdr",
+      "the_sky_is_on_fire_4k.hdr"
+    ],
+    "objects": 82032,
+    "markers": 26,
+    "range": [
+      1,
+      6960
+    ],
+    "mix": "753223a091933b5c0e54d003dcf56bd731551e10f66d8b025369b4673125735f"
+  },
+  {
+    "kind": "shots",
+    "file": "outputs/宫阙四时/分镜/01_春明午门.blend",
+    "dependencies": [
+      "A_补建宫宇.blend",
+      "B_保和殿.blend",
+      "D_远景环境.blend",
+      "G_午门与太和门.blend",
+      "L_灯彩与花木.blend",
+      "S_宫城基址.blend",
+      "T_太和殿.blend",
+      "sunflowers_puresky_4k.hdr"
+    ],
+    "objects": 19424,
+    "markers": 3,
+    "range": [
+      1,
+      726
+    ]
+  },
+  {
+    "kind": "shots",
+    "file": "outputs/宫阙四时/分镜/02_金水晴虹.blend",
+    "dependencies": [
+      "A_补建宫宇.blend",
+      "B_保和殿.blend",
+      "D_远景环境.blend",
+      "G_午门与太和门.blend",
+      "L_灯彩与花木.blend",
+      "S_宫城基址.blend",
+      "T_太和殿.blend",
+      "Z_中和殿.blend",
+      "sunflowers_puresky_4k.hdr"
+    ],
+    "objects": 33273,
+    "markers": 3,
+    "range": [
+      727,
+      1358
+    ]
+  },
+  {
+    "kind": "shots",
+    "file": "outputs/宫阙四时/分镜/03_太和丹陛.blend",
+    "dependencies": [
+      "A_补建宫宇.blend",
+      "B_保和殿.blend",
+      "D_远景环境.blend",
+      "G_午门与太和门.blend",
+      "L_灯彩与花木.blend",
+      "S_宫城基址.blend",
+      "T_太和殿.blend",
+      "Z_中和殿.blend",
+      "sunflowers_puresky_4k.hdr"
+    ],
+    "objects": 30483,
+    "markers": 2,
+    "range": [
+      1359,
+      2128
+    ]
+  },
+  {
+    "kind": "shots",
+    "file": "outputs/宫阙四时/分镜/04_金殿仰观.blend",
+    "dependencies": [
+      "A_补建宫宇.blend",
+      "D_远景环境.blend",
+      "L_灯彩与花木.blend",
+      "S_宫城基址.blend",
+      "T_太和殿.blend",
+      "Z_中和殿.blend",
+      "kloppenheim_06_puresky_4k.hdr",
+      "sunflowers_puresky_4k.hdr"
+    ],
+    "objects": 16839,
+    "markers": 3,
+    "range": [
+      2129,
+      2840
+    ]
+  },
+  {
+    "kind": "shots",
+    "file": "outputs/宫阙四时/分镜/05_三殿秋声.blend",
+    "dependencies": [
+      "A_补建宫宇.blend",
+      "B_保和殿.blend",
+      "D_远景环境.blend",
+      "L_灯彩与花木.blend",
+      "S_宫城基址.blend",
+      "T_太和殿.blend",
+      "Z_中和殿.blend",
+      "kloppenheim_06_puresky_4k.hdr",
+      "sunflowers_puresky_4k.hdr"
+    ],
+    "objects": 39519,
+    "markers": 4,
+    "range": [
+      2841,
+      3601
+    ]
+  },
+  {
+    "kind": "shots",
+    "file": "outputs/宫阙四时/分镜/06_凌空入苑.blend",
+    "dependencies": [
+      "A_补建宫宇.blend",
+      "B_保和殿.blend",
+      "D_远景环境.blend",
+      "E_东六宫.blend",
+      "L_灯彩与花木.blend",
+      "S_宫城基址.blend",
+      "T_太和殿.blend",
+      "Z_中和殿.blend",
+      "kloppenheim_06_puresky_4k.hdr"
+    ],
+    "objects": 40323,
+    "markers": 2,
+    "range": [
+      3602,
+      4199
+    ]
+  },
+  {
+    "kind": "shots",
+    "file": "outputs/宫阙四时/分镜/07_长街银杏.blend",
+    "dependencies": [
+      "A_补建宫宇.blend",
+      "D_远景环境.blend",
+      "E_东六宫.blend",
+      "L_灯彩与花木.blend",
+      "S_宫城基址.blend",
+      "T_太和殿.blend",
+      "Z_中和殿.blend",
+      "grasslands_sunset_4k.hdr",
+      "kloppenheim_06_puresky_4k.hdr",
+      "the_sky_is_on_fire_4k.hdr"
+    ],
+    "objects": 28396,
+    "markers": 1,
+    "range": [
+      4200,
+      4448
+    ]
+  },
+  {
+    "kind": "shots",
+    "file": "outputs/宫阙四时/分镜/08_霞染金阙.blend",
+    "dependencies": [
+      "A_补建宫宇.blend",
+      "D_远景环境.blend",
+      "E_东六宫.blend",
+      "L_灯彩与花木.blend",
+      "S_宫城基址.blend",
+      "T_太和殿.blend",
+      "W_西六宫.blend",
+      "Z_中和殿.blend",
+      "grasslands_sunset_4k.hdr",
+      "kloppenheim_06_puresky_4k.hdr",
+      "qwantani_dusk_2_puresky_4k.hdr",
+      "the_sky_is_on_fire_4k.hdr"
+    ],
+    "objects": 30340,
+    "markers": 4,
+    "range": [
+      4449,
+      5549
+    ]
+  },
+  {
+    "kind": "shots",
+    "file": "outputs/宫阙四时/分镜/09_庭院初雪.blend",
+    "dependencies": [
+      "A_补建宫宇.blend",
+      "D_远景环境.blend",
+      "L_灯彩与花木.blend",
+      "S_宫城基址.blend",
+      "T_太和殿.blend",
+      "W_西六宫.blend",
+      "Z_中和殿.blend",
+      "qwantani_dusk_1_puresky_4k.hdr",
+      "qwantani_dusk_2_puresky_4k.hdr"
+    ],
+    "objects": 10701,
+    "markers": 2,
+    "range": [
+      5550,
+      6023
+    ]
+  },
+  {
+    "kind": "shots",
+    "file": "outputs/宫阙四时/分镜/10_灯照西苑.blend",
+    "dependencies": [
+      "A_补建宫宇.blend",
+      "D_远景环境.blend",
+      "L_灯彩与花木.blend",
+      "S_宫城基址.blend",
+      "T_太和殿.blend",
+      "W_西六宫.blend",
+      "Z_中和殿.blend",
+      "qwantani_dusk_1_puresky_4k.hdr",
+      "qwantani_dusk_2_puresky_4k.hdr"
+    ],
+    "objects": 20615,
+    "markers": 1,
+    "range": [
+      6024,
+      6498
+    ]
+  },
+  {
+    "kind": "shots",
+    "file": "outputs/宫阙四时/分镜/11_万家灯火.blend",
+    "dependencies": [
+      "A_补建宫宇.blend",
+      "B_保和殿.blend",
+      "D_远景环境.blend",
+      "L_灯彩与花木.blend",
+      "S_宫城基址.blend",
+      "T_太和殿.blend",
+      "W_西六宫.blend",
+      "Z_中和殿.blend",
+      "qwantani_dusk_1_puresky_4k.hdr"
+    ],
+    "objects": 38836,
+    "markers": 1,
+    "range": [
+      6499,
+      6960
+    ]
+  },
+  {
+    "kind": "gallery",
+    "file": "outputs/宫阙四时/殿内细览/太和殿_内檐.blend",
+    "dependencies": [
+      "D_远景环境.blend",
+      "S_宫城基址.blend",
+      "T_太和殿.blend",
+      "Z_中和殿.blend",
+      "kloppenheim_06_puresky_4k.hdr"
+    ],
+    "objects": 11689,
+    "cameras": [
+      "金龙柱与宝座",
+      "金台御座",
+      "藻井与明镜"
+    ]
+  },
+  {
+    "kind": "gallery",
+    "file": "outputs/宫阙四时/殿内细览/中和殿_内檐.blend",
+    "dependencies": [
+      "S_宫城基址.blend",
+      "Z_中和殿.blend",
+      "kloppenheim_06_puresky_4k.hdr"
+    ],
+    "objects": 484,
+    "cameras": [
+      "允执厥中",
+      "御座与香具",
+      "西次间肩舆"
+    ]
+  },
+  {
+    "kind": "gallery",
+    "file": "outputs/宫阙四时/殿内细览/保和殿_内檐.blend",
+    "dependencies": [
+      "B_保和殿.blend",
+      "kloppenheim_06_puresky_4k.hdr"
+    ],
+    "objects": 7938,
+    "cameras": [
+      "明间与后屏",
+      "镂雕金龙",
+      "暖阁与梁枋"
+    ]
+  },
+  {
+    "kind": "gallery",
+    "file": "outputs/宫阙四时/殿内细览/交泰殿_内檐.blend",
+    "dependencies": [
+      "A_补建宫宇.blend",
+      "T_太和殿.blend",
+      "Z_中和殿.blend",
+      "kloppenheim_06_puresky_4k.hdr"
+    ],
+    "objects": 580,
+    "cameras": [
+      "无为匾下",
+      "西次间自鸣钟",
+      "东次间铜壶滴漏"
+    ]
+  },
+  {
+    "kind": "libraries",
+    "file": "outputs/宫阙四时/构件库/A_补建宫宇.blend"
+  },
+  {
+    "kind": "libraries",
+    "file": "outputs/宫阙四时/构件库/B_保和殿.blend"
+  },
+  {
+    "kind": "libraries",
+    "file": "outputs/宫阙四时/构件库/D_远景环境.blend"
+  },
+  {
+    "kind": "libraries",
+    "file": "outputs/宫阙四时/构件库/E_东六宫.blend"
+  },
+  {
+    "kind": "libraries",
+    "file": "outputs/宫阙四时/构件库/G_午门与太和门.blend"
+  },
+  {
+    "kind": "libraries",
+    "file": "outputs/宫阙四时/构件库/L_灯彩与花木.blend"
+  },
+  {
+    "kind": "libraries",
+    "file": "outputs/宫阙四时/构件库/S_宫城基址.blend"
+  },
+  {
+    "kind": "libraries",
+    "file": "outputs/宫阙四时/构件库/T_太和殿.blend"
+  },
+  {
+    "kind": "libraries",
+    "file": "outputs/宫阙四时/构件库/W_西六宫.blend"
+  },
+  {
+    "kind": "libraries",
+    "file": "outputs/宫阙四时/构件库/Z_中和殿.blend"
+  },
+  {
+    "kind": "originals",
+    "file": "originals/Gugong-Spring-03.blend",
+    "meshes": 1710,
+    "materials": 158,
+    "scenes": 13,
+    "packed": 0
+  },
+  {
+    "kind": "originals",
+    "file": "originals/Zhonghedian.blend",
+    "meshes": 195,
+    "materials": 50,
+    "scenes": 7,
+    "packed": 4
+  },
+  {
+    "kind": "originals",
+    "file": "originals/太和殿_整殿_V02.blend",
+    "meshes": 5618,
+    "materials": 157,
+    "scenes": 10,
+    "packed": 0
+  },
+  {
+    "kind": "originals",
+    "file": "originals/保和殿_整殿_V01.blend",
+    "meshes": 4384,
+    "materials": 204,
+    "scenes": 15,
+    "packed": 0
+  },
+  {
+    "kind": "originals",
+    "file": "originals/Xiliugong-04.blend",
+    "meshes": 2097,
+    "materials": 215,
+    "scenes": 37,
+    "packed": 7
+  },
+  {
+    "kind": "originals",
+    "file": "originals/东六宫_总模型_V02.blend",
+    "meshes": 2487,
+    "materials": 130,
+    "scenes": 31,
+    "packed": 0
+  },
+  {
+    "kind": "covers",
+    "file": "cover-study/reference-hill.blend",
+    "objects": 31697,
+    "dependencies": [
+      "A_补建宫宇.blend",
+      "B_保和殿.blend",
+      "D_远景环境.blend",
+      "G_午门与太和门.blend",
+      "S_宫城基址.blend",
+      "T_太和殿.blend",
+      "Z_中和殿.blend",
+      "sunflowers_puresky_4k.hdr"
+    ]
+  }
+]

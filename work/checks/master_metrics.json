@@ -1,0 +1,1 @@
+{"frames": 6960, "mean_ssim": 0.987833, "min_ssim": 0.972481, "percent01_ssim": 0.978108, "min_ssim_frame": 48, "mean_psnr_db": 44.925531, "min_psnr_db": 37.3, "min_psnr_frame": 2758, "integrated_lufs": -18.4, "range_lu": 18.9, "true_peak_dbtp": -1.7, "black_segments": 0}

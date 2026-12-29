@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宫阙四时　·　殿内细览</title>
+<style>
+@@CSS@@
+header a,footer a{white-space:nowrap}
+button:focus-visible,a:focus-visible{outline:2px solid #ffd590;outline-offset:3px}
+header>a{font-size:14px;text-decoration:none;color:var(--brass)}
+nav{display:grid;grid-template-columns:repeat(4,1fr);margin:clamp(19px,2vw,34px) 0;gap:12px}
+nav button{padding:0 0 15px;color:#bbae93;font:normal clamp(17px,1.34vw,26px)/1.4 var(--serif);letter-spacing:.22em;border-bottom:1px solid var(--fine)}
+nav button:hover{color:#fff0d0}
+nav button[aria-pressed=true]{color:var(--chalk);border-bottom:2px solid #cb704d}
+main{display:grid;grid-template-columns:minmax(0,3.5fr) minmax(254px,1fr);gap:clamp(21px,2.6vw,54px)}
+figure{display:grid;align-content:start}
+figure a{background:#0c0e0b;box-shadow:0 12px 35px #0003;overflow:hidden;aspect-ratio:16/9;cursor:zoom-in}
+img{display:block;width:100%;height:100%;object-fit:cover}figure img{object-fit:contain}
+figcaption{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px}
+figcaption button{padding:9px 15px;font-size:14px;background:#211f1b;border:1px solid var(--fine);color:var(--chalk)}
+figcaption button:hover{border-color:var(--brass)}
+#count{color:var(--brass);font:15px/1.4 ui-monospace,monospace;letter-spacing:.08em}
+aside{padding-left:clamp(16px,1.9vw,42px);border-left:1px solid var(--fine);display:flex;flex-direction:column;gap:18px}
+#place{color:var(--brass);letter-spacing:.17em;font-size:14px}
+h2{font:500 clamp(23px,2.1vw,40px)/1.4 var(--serif);letter-spacing:.13em}
+aside p{font-size:14px;line-height:2.05;letter-spacing:.044em;color:#cec7b4}
+aside .meta{font-size:12px;letter-spacing:.04em;line-height:2.04;color:#a99f8c;border-top:1px solid var(--fine);padding-top:16px;margin-top:auto}
+#strip{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+#strip button{position:relative;padding:0;aspect-ratio:16/9;opacity:.51}
+#strip button span{position:absolute;left:3px;bottom:3px;background:rgba(20,20,16,.82);color:#ecd4aa;font:11px/1.1 monospace;padding:3px 5px}
+#strip button[aria-current=true]{opacity:1;outline:solid 1px var(--brass);outline-offset:4px}
+#strip button:hover{opacity:.92}
+footer{margin-top:28px;padding:19px 0 3px;border-top:1px solid var(--fine);color:#aaa18b;font-size:12px;line-height:2.1;gap:22px}
+footer div{max-width:1030px}
+@media(max-width:940px){.sub{display:none}main{grid-template-columns:minmax(0,1fr)}aside{border:0;padding:0;gap:12px}#strip{max-width:490px}aside .meta{margin-top:8px}nav{gap:6px}nav button{letter-spacing:.08em;padding-bottom:9px}figcaption{margin-top:12px}figcaption button{padding:8px 13px}footer{align-items:flex-start;flex-direction:column;gap:12px}.logo{gap:10px}h1{letter-spacing:.08em;font-size:24px}header{gap:5px}header>a{font-size:12px}.seal{font-size:14px}}
+</style></head><body>
+<header><div class="logo"><span class="seal" aria-hidden="true">內<br>檐</span><h1>殿内细览</h1><div class="sub">宫阙四时<br>四座殿堂　十二个镜位</div></div><a href="../飞行导览.html">返回飞行导览　↗</a></header>
+<nav aria-label="选择宫殿">@@NAV@@</nav>
+<main><figure><a aria-label="打开原尺寸静帧" id="open" target="_blank" rel="noopener" href="@@URL@@"><img alt="@@TITLE@@" id="img" src="@@URL@@"></a>
+<figcaption><button id="back">‹　上一幅</button><span id="count">01 / 12</span><button id="forward">下一幅　›</button></figcaption></figure>
+<aside aria-live="polite"><div id="place">太和殿</div><h2 id="topic">@@TITLE@@</h2><p id="desc">@@DESC@@</p>
+<div id="strip"></div><p id="instructions">点主图可查看原图，按左右方向键可换图。</p><p class="meta" id="meta"></p></aside></main>
+<footer><div>这些静帧为近看内檐单独布光，保留总装中的构件与坐标。交泰殿拟配了时器、屏心与天花，钟机和水路未作仿真。原件范围与参考资料见制作说明。</div><a href="../制作说明.md">制作说明</a></footer>
+<script>
+'use strict';
+const views=@@INDEX@@;
+const $=s=>document.getElementById(s),tabs=[...document.querySelectorAll('nav button')];
+let here=0;
+const thumbs=Array.from({length:3},(_,i)=>{
+ const b=document.createElement('button'),p=document.createElement('img'),c=document.createElement('span');
+ p.alt=''; b.append(p,c);$('strip').append(b);b.onclick=()=>display(here-here%3+i);return b;
+});
+function display(n){
+ here=((n%views.length)+views.length)%views.length;
+ const v=views[here], section=Math.floor(here/3);
+ tabs.forEach((t,i)=>t.setAttribute('aria-pressed',String(i===section)));
+ $('img').alt=v[0]+' · '+v[1];$('img').src=v[3];$('open').href=v[3];
+ $('place').textContent=v[0]+'　·　第 '+v[5]+' 机位';
+ $('topic').textContent=v[1];$('desc').textContent=v[2];$('count').textContent=String(here+1).padStart(2,'0')+' / 12';
+ $('meta').textContent='在本目录打开「'+v[4]+'」，跳到第 '+v[5]+' 帧可查看当前相机。焦距 '+v[6]+' 毫米。';
+ thumbs.forEach((b,i)=>{
+  const a=section*3+i, item=views[a];
+  b.querySelector('img').src=item[3];b.querySelector('span').textContent=String(a+1).padStart(2,'0');
+  b.setAttribute('aria-current',String(here===a));b.setAttribute('aria-label','查看'+item[1]);b.title=item[1];
+ });
+}
+tabs.forEach(t=>t.onclick=()=>display(Number(t.dataset.n)));
+$('back').onclick=()=>display(here-1);$('forward').onclick=()=>display(here+1);
+document.addEventListener('keydown',ev=>{
+ if(ev.altKey||ev.metaKey||ev.ctrlKey)return;
+ if(ev.key==='ArrowRight'||ev.key==='ArrowLeft'){ev.preventDefault();display(here+(ev.key==='ArrowRight'?1:-1))}
+});
+display(0);
+</script></body></html>

@@ -30,6 +30,13 @@ work/tools*.json
 outputs/宫阙四时/
 originals/
 downloads/
+.downloads/
+cover-study/*.png
+cover-study/high/*.png
+work/**/*.jpg
+work/**/*.png
+work/*.jpg
+work/*.png
 .local/
 *.blend
 *.hdr

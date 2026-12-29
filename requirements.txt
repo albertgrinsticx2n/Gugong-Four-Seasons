@@ -1,0 +1,7 @@
+# CPython 3.12. Blender's own Python is used separately for scene construction.
+numpy==2.3.5
+scipy==1.18.1
+pillow==13.0.0
+av==19.1.0
+opencv-python-headless==5.1.0.95
+imageio-ffmpeg==0.8.2

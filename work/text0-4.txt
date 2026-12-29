@@ -1,0 +1,32 @@
+02 · 资料索引.md
+# 春景布置依据
+
+所有图像均从三维模型出图。以下为选择尺度、构件和植栽分区时查阅的故宫博物院公开资料。原宫城地基依据另见工程内的基址资料索引。
+
+## 城垣与门台
+
+[紫禁城的城垣](https://www.dpm.org.cn/explore/building/236441.html) 提供名义控制尺寸。墙身由墙脚 8.62 米渐收到顶部 6.66 米，高 9.90 米。外侧堞墙另高 1.34 米，厚 0.37 米。地形沿用基址 01。转角、各门相接处按已有轮廓过渡。
+
+[午门](https://www.dpm.org.cn/explore/building/236454.html)　[神武门](https://www.dpm.org.cn/explore/building/236456.html)　[东华门](https://www.dpm.org.cn/explore/building/236502.html)
+
+本版以午门凹形城台和五个通道为控制，另三门各设三道券洞。洞口净高、砖石收边、门钉与漫道参照形制布置，西华门按与东华门对应的关系简化。
+
+## 宫苑植物
+
+[故宫博物院植物景观资料](https://www.dpm.org.cn/Uploads/file/2024/12/18/1734508564FKMOcoIak260.pdf#page=13)　[故宫春季赏花路线](https://young.dpm.org.cn/category/170)　[御花园资料](https://www.dpm.org.cn/Uploads/File/2024/07/22/u669dd30a7f61c.pdf#page=11)
+
+正朝仪典空间保持开敞。取断虹桥北十八槐、皇极门内油松和慈宁宫花园银杏作为特色树群。东路文华门前以海棠为主，承乾宫以梨花为主，钟粹宫配玉兰。古树树形、开花密度和数量由本版造景设定，树种名称是建模类别。枝条、花瓣、叶片、树皮与叶色由参数生成。
+
+[慈宁宫花园](https://www.dpm.org.cn/explore/building/236536.html)　[临溪亭](https://www.dpm.org.cn/explore/building/236537.html)　[堆秀山](https://www.dpm.org.cn/explore/building/236429.html)
+
+以临溪亭台基两侧的池面、花池与南侧银杏形成西部庭园。堆秀山取约 10 米的相对高度，设南向洞券、叠石与登山踏步，御景亭只留基座。具体石形、石缝、洞内构件与蹬道走向有待根据测绘校正。
+
+## 水岸、栏杆与装饰
+
+[断虹桥](https://www.dpm.org.cn/explore/building/236575.html)　[太和门广场与内金水桥](https://www.dpm.org.cn/Uploads/File/2020/10/23/u5f9254d1598ec.pdf#page=14)　[三台石栏及排水资料](https://www.dpm.org.cn/Uploads/pdf/5064/T00092_00.pdf)
+
+断虹桥按 18.7 米长、9.2 米宽重做桥面和栏杆。五桥及沿河石栏继承地基河道线形。三台按原模型的地栿与阶陛留口增补望柱、栏板和出水口，局部雕饰仍为概括体。
+
+[九龙壁](https://www.dpm.org.cn/explore/building/236477.html)　[故宫九龙壁资料](https://img.dpm.org.cn/Uploads/pdf/1943/T00013_00.pdf#page=1)
+
+以 29.4 米长、3.5 米高和 0.45 米壁厚作为控制。琉璃面以 270 块作为分格起点，黄色正龙居中，辅以蓝、白、紫、黄各龙。轮廓、分格、鳞纹、海水、斗栱与脊饰均为程式化重构。须弥座及挑檐超出壁身厚度。

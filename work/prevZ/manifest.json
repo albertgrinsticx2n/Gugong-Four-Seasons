@@ -1,0 +1,46 @@
+{
+  "status": "completed",
+  "source": "originals/Zhonghedian.blend",
+  "source_sha256": "dda93edae6f8dbed8a7ade43b74ebc9f4a3a0cc630b8561652fec9063882e6b2",
+  "blender_version": "5.2.0 LTS",
+  "frames": [
+    {
+      "frame": 1,
+      "seconds_from_start": 0.0,
+      "image": "work/prevZ/frame_000001.png",
+      "camera": "视点 A",
+      "camera_location": [
+        18.0,
+        -49.0,
+        14.5
+      ],
+      "camera_lens_mm": 50.0
+    }
+  ],
+  "limitations": [
+    "Sparse frames do not establish timing or smoothness.",
+    "Physics caches are not baked; simulations may require sequential evaluation.",
+    "Rendering does not establish aesthetic quality or user preference."
+  ],
+  "scene": "A  中和殿 · 全模",
+  "engine": "CYCLES",
+  "original_resolution": [
+    2000,
+    1320,
+    100
+  ],
+  "preview_resolution": [
+    720,
+    475
+  ],
+  "fps": 24.0,
+  "frame_range": [
+    1,
+    250
+  ],
+  "view_transform": "AgX",
+  "exposure": 0.12999999523162842,
+  "render_border": false,
+  "source_will_be_saved": false,
+  "source_unchanged": true
+}

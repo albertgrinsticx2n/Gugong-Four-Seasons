@@ -1,0 +1,1 @@
+[{"scene": 1, "frame": 727, "mae": 0.294, "mean_low": 0.207, "p99": 1.0, "peak": 11, "count": 0, "size": 451584, "blobs": []}, {"scene": 2, "frame": 1359, "mae": 0.084, "mean_low": 0.067, "p99": 1.0, "peak": 21, "count": 2, "size": 451584, "blobs": [[448, 257, 1, 2, 2]]}]
