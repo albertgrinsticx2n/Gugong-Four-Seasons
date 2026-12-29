@@ -425,5 +425,145 @@
       "Z_中和殿.blend",
       "sunflowers_puresky_4k.hdr"
     ]
+  },
+  {
+    "kind": "construction",
+    "file": "work/cleanlibs/A_补建宫宇.blend",
+    "objects": 341,
+    "libraries": 0,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/cleanlibs/B_保和殿.blend",
+    "objects": 7920,
+    "libraries": 0,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/cleanlibs/D_远景环境.blend",
+    "objects": 10171,
+    "libraries": 0,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/cleanlibs/E_东六宫.blend",
+    "objects": 13938,
+    "libraries": 0,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/cleanlibs/G_raw.blend",
+    "objects": 15358,
+    "libraries": 2,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/cleanlibs/G_午门与太和门.blend",
+    "objects": 16359,
+    "libraries": 3,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/cleanlibs/S_宫城基址.blend",
+    "objects": 15792,
+    "libraries": 0,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/cleanlibs/T_太和殿.blend",
+    "objects": 10897,
+    "libraries": 0,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/cleanlibs/W_西六宫.blend",
+    "objects": 4413,
+    "libraries": 0,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/cleanlibs/Z_中和殿.blend",
+    "objects": 303,
+    "libraries": 0,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/G_original_test.blend",
+    "objects": 15358,
+    "libraries": 0,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/checks/audio_check.blend",
+    "objects": 0,
+    "libraries": 0,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/inner/A_previous.blend",
+    "objects": 341,
+    "libraries": 0,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/inner/A_补建宫宇.blend",
+    "objects": 1432,
+    "libraries": 2,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/inner/T_太和殿.blend",
+    "objects": 10897,
+    "libraries": 0,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/inner/Z_中和殿.blend",
+    "objects": 303,
+    "libraries": 0,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/inner/edits.blend",
+    "objects": 1098,
+    "libraries": 2,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/rooms/approved/A_补建宫宇.blend",
+    "objects": 1593,
+    "libraries": 2,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/rooms/approved/T_太和殿.blend",
+    "objects": 10897,
+    "libraries": 0,
+    "images": 0
+  },
+  {
+    "kind": "construction",
+    "file": "work/rooms/approved/Z_中和殿.blend",
+    "objects": 303,
+    "libraries": 0,
+    "images": 0
   }
 ]

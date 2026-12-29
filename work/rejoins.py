@@ -6,8 +6,10 @@ import cv2
 import numpy as np
 cv2.setNumThreads(1)
 def points(end):
-    path=ROOT/'logs'/'pipeline.txt'
-    lines=(path if path.is_file() else ROOT/'checks'/'production_ranges.txt').read_text(encoding='utf8')
+    # A new audit writes its own pipeline log even when it renders no frames.
+    # Retain all published restart points alongside any later local renders.
+    sources=(ROOT/'checks'/'production_ranges.txt', ROOT/'logs'/'pipeline.txt')
+    lines='\n'.join(p.read_text(encoding='utf8') for p in sources if p.is_file())
     return sorted(set((int(first),int(j)) for j,first in re.findall(r'开始 expose (\d+) raw 1920 \d+ (\d+) \d+',lines) if bounds(int(j))[0]<int(first) and int(first)+6<=end))
 def measured(i):
     values=[]

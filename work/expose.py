@@ -41,7 +41,8 @@ s.render.image_settings.compression=17
 s.render.dither_intensity=1.0
 dest=ROOT/'footage'/fn
 dest.mkdir(parents=True,exist_ok=True)
-log=dest/('run-%02d.jsonl'%j)
+# The published run-*.jsonl files are the provenance of the released PNGs.
+log=dest/('run-local-%02d.jsonl'%j)
 start=perf_counter()
 def note(sc,*data):
     global start

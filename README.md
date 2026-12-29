@@ -28,7 +28,7 @@ python tools/download.py --verify --all
 
 下载工具只依赖 Python 3.11 及以上版本的标准库。全量安装约 24.31 GB，建议留出 30 GB 空间。已验证的本地文件会跳过，有修改的文件会保留。按需下载可改用 `python tools/download.py project`、`python tools/download.py originals` 或 `python tools/download.py --frames 2129:2131`。
 
-[所有下载项](docs/DOWNLOADS.md) · [复现、渲染与核验](docs/REPRODUCE.md) · [文件索引](tools/assets.json) · [SHA-256 校验表](SHA256SUMS.txt)
+[所有下载项](docs/DOWNLOADS.md) · [复现与渲染](docs/REPRODUCE.md) · [成片校验报告](docs/VERIFICATION.md) · [文件索引](tools/assets.json) · [SHA-256 校验表](SHA256SUMS.txt)
 
 ## 沿途四时
 

@@ -13,7 +13,7 @@ from mathutils import Quaternion
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
 parser.add_argument("--root", type=Path, default=ROOT)
-parser.add_argument("--scope", nargs="+", choices=["main", "shots", "gallery", "originals", "covers", "libraries"], default=["main", "shots", "gallery"])
+parser.add_argument("--scope", nargs="+", choices=["main", "shots", "gallery", "originals", "covers", "libraries", "construction"], default=["main", "shots", "gallery"])
 opts = parser.parse_args(sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else [])
 base = opts.root.resolve()
 project = base / "outputs" / "宫阙四时"
@@ -78,6 +78,8 @@ def check(row):
         assert sorted(libs + files) == sorted(row["dependencies"]), (libs, files)
     if "objects" in row:
         assert len(scene.objects) == row["objects"], (path, len(scene.objects), row["objects"])
+    if row["kind"] == "construction":
+        assert len(libs) == row["libraries"] and len(files) == row["images"]
     if row["kind"] == "covers":
         assert {o.name for o in scene.objects if o.type == "CAMERA"} == {"中轴参考 · 庭院分布", "中轴参考 · 城楼剪影"}
         assert sum(o.type == "LIGHT" and o.data.type == "SUN" for o in scene.objects) == 1

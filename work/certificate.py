@@ -41,7 +41,8 @@ def text_report():
     jumps=[item for item in web if item[0]=='seek']
     assert len(jumps)==64 and all(abs(x[2]-x[1])<.07 for x in jumps)
     assert len(gallery)==13 and len({item[1] for item in gallery[:-1]})==12
-    r=['# 宫阙四时 · 成片与工程校验','',
+    notice=(ROOT/'handbook.md').read_text(encoding='utf8').split('\n\n')[1].strip()
+    r=['# 宫阙四时 · 成片与工程校验','',notice,'',
        '## 播放文件','',
        '| 文件 | 画面 | 时长 | 音轨 | 大小 |',
        '| --- | --- | --- | --- | --- |']
@@ -74,7 +75,7 @@ def text_report():
        '## 工程移位检查','',
        f"- 将 Blender 工程、构件库和 HDR 文件从压缩包解到另一目录，在 {unpacked['version']} 中禁用文件自动脚本后加载总装。场景有 {unpacked['objects']:,} 个对象，解析到 {len(unpacked['libraries'])} 个链接库、{len(unpacked['skies'])} 张外部 HDR 天光和 {unpacked['markers']} 个时间轴标记。未发现缺失资源。内置混音与封装前的 WAV 校验值相同。",
        '- 11 个分镜已在解压副本中逐一打开并核对链接，分段相机的位置、旋转与焦距逐帧比对通过。四个殿内细览工程已在同一副本中重开，十二个机位与各自静帧的相机名称、帧号相符。所需文件见[工程依赖表](工程依赖.csv)。',
-       '- 公开版包含清理路径的六份输入文件。原件信息见[原件装配记录](原件装配记录.csv)，分段实际采样数见[成片渲染参数](成片渲染参数.csv)。',
+       '- 制作时核对了六份输入文件，公开版使用清理路径的副本。原件信息见[原件装配记录](原件装配记录.csv)，分段实际采样数见[成片渲染参数](成片渲染参数.csv)。',
        '',
        '## 离线导览','',
        f"- 在桌面浏览器中从本地打开[飞行导览](../飞行导览.html)。用有声成片测试原速、半速和 {len(jumps)} 次跳转，覆盖四季、10 个地图位置及 23 个沿途看点。向前和向后切换时，检查播放位置、季节、标题、累计航程和焦距显示。",
@@ -103,6 +104,6 @@ if __name__=='__main__':
     from dependencies import record
     record()
     guide=text_report()
-    (PROJECT/'资料'/'成片校验.md').write_text(guide,encoding='utf8')
+    (PROJECT/'资料'/'成片校验.md').write_text(guide,encoding='utf8',newline='\n')
     shutil.copyfile(ROOT/'handbook.md',PROJECT/'制作说明.md')
     print('成片校验',len(guide))

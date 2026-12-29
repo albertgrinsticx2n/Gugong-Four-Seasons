@@ -33,7 +33,7 @@ def check_and_build():
         bl(['expose',j,STAGE.name,896,12,'cross',*extra],f'dock{j:02d}')
         assert all(p.is_file()and p.stat().st_size>1024 for p in imgs)
         if j in (5,6,2,10):
-            subprocess.run([sys.executable,'edgecheck.py',STAGE.name],cwd=ROOT,check=True,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+            subprocess.run([sys.executable,'-X','utf8','edgecheck.py',STAGE.name],cwd=ROOT,check=True,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
     checks=json.loads((STAGE/'seams.json').read_text(encoding='utf8'))
     if len(checks)!=10:raise RuntimeError('请确认各段交接')
     status('交接检查',len(checks),'段','最大差异像素数',max(v['count']for v in checks))
@@ -49,7 +49,7 @@ def native():
 def encode():
     for name in ('deliver.py','inspectfilm.py'):
         with (ROOT/'logs'/(name+'.log')).open('a',encoding='utf8')as f:
-            subprocess.run([sys.executable,'-u',name],cwd=ROOT,check=True,stdout=f,stderr=subprocess.STDOUT,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+            subprocess.run([sys.executable,'-X','utf8','-u',name],cwd=ROOT,check=True,stdout=f,stderr=subprocess.STDOUT,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
         status('完成',name)
 if __name__=='__main__':
     with active_render():

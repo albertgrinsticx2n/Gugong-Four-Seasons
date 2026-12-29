@@ -21,6 +21,7 @@ work/logs/
 work/ffpath.txt
 work/checks/relocate/
 work/footage/raw/*.png
+work/footage/**/run-local-*.jsonl
 work/encode/
 work/sound/*.wav
 work/sky/

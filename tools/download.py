@@ -1,6 +1,5 @@
 """Download and verify Gugong Four Seasons release assets. Python 3.11+, standard library only."""
 import argparse
-import contextlib
 import errno
 import hashlib
 import http.client
@@ -109,6 +108,14 @@ def verify_archive(path, asset):
     require(digest(path) == asset["sha256"], f"SHA-256 mismatch: {path}")
 
 
+def quarantine(partial):
+    # An interrupted transfer may reach the expected length with corrupted bytes.
+    retained = partial.with_name(f"{partial.name}.{time.time_ns()}.corrupt")
+    require(not retained.exists(), f"Retained file already exists: {retained}")
+    partial.rename(retained)
+    print(f"  Damaged partial download preserved at {retained}", flush=True)
+
+
 def download(url, asset, directory, offline):
     """Reuse completed archives or continue an interrupted HTTP transfer when supported."""
     target = safe_path(directory, asset["name"])
@@ -120,7 +127,9 @@ def download(url, asset, directory, offline):
     total = asset["size"]
     for attempt in range(5):
         start = partial.stat().st_size if partial.exists() else 0
-        require(start <= total, f"Partial file is too large: {partial}")
+        if start > total:
+            quarantine(partial)
+            start = 0
         headers = {"User-Agent": "Gugong-Four-Seasons/1", "Accept-Encoding": "identity"}
         if start:
             headers["Range"] = f"bytes={start}-"
@@ -149,7 +158,13 @@ def download(url, asset, directory, offline):
                                 next_log = time.monotonic() + 15
                 if partial.stat().st_size != total:
                     raise OSError("Transfer interrupted")
-            verify_archive(partial, asset)
+            try:
+                verify_archive(partial, asset)
+            except ValueError:
+                quarantine(partial)
+                if attempt == 4:
+                    raise
+                continue
             require(not target.exists(), f"Archive appeared during transfer: {target}")
             partial.rename(target)
             return target, True

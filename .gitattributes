@@ -7,7 +7,7 @@
 *.csv -text whitespace=cr-at-eol
 *.json text eol=lf
 *.jsonl text eol=lf
-*.sha256 -text
+*.sha256 -text whitespace=cr-at-eol
 *.blend binary
 *.mp4 binary
 *.wav binary
