@@ -2,7 +2,7 @@
 
 从春晨的海棠下起飞，穿午门，掠过内金水桥，沿丹陛进入太和殿。抬头看过蟠龙藻井，再飞出殿门。越过银杏和夕阳里的琉璃瓦，雪已落在储秀宫的窗前。
 
-[分镜表](docs/tables/分镜表.csv)　[相机轨迹](docs/tables/相机轨迹.csv)　[还原范围与依据](docs/SCENE.md)　[制作与复核流程](docs/REPRODUCE.md)
+[下载 Blender 主工程 · 2.10 GB](https://github.com/albertgrinsticx2n/Gugong-Four-Seasons/releases/download/v1.0.0/gugong-complete.zip)　[观看版 MP4 · 479 MB](https://github.com/albertgrinsticx2n/Gugong-Four-Seasons/releases/download/v1.0.0/gugong-1080p60.mp4)　[无声版](https://github.com/albertgrinsticx2n/Gugong-Four-Seasons/releases/download/v1.0.0/gugong-silent-1080p60.mp4)　[两张封面](https://github.com/albertgrinsticx2n/Gugong-Four-Seasons/releases/download/v1.0.0/covers.zip)
 
 [![宫阙四时 · 霞映金阙](outputs/宫阙四时_封面/故宫_霞映金阙_横版4x3.png)](outputs/宫阙四时_封面/故宫_霞映金阙_横版4x3.png)
 
@@ -12,7 +12,7 @@
 
 ## 从哪里开始
 
-**v1.0.0 的大型文件正在上传，待校验完成后将出现在 [Releases](https://github.com/albertgrinsticx2n/Gugong-Four-Seasons/releases)。** 发布完成后即可使用下方命令和分包直链。
+完整制作资料见 [v1.0.0 版本页](https://github.com/albertgrinsticx2n/Gugong-Four-Seasons/releases/tag/v1.0.0) 和 [逐包下载索引](docs/DOWNLOADS.md)。
 
 - **直接看成片**　有声和无声两版使用相同的 H.264 视频流，适合观看或重新配音。
 - **打开 Blender**　解压 `gugong-complete.zip`，保留目录结构，打开 `outputs/宫阙四时/宫阙四时_总装.blend`。包里有 11 个分镜、10 个构件库、4 个内檐工程、6 幅天光、两版影片和离线导览。
